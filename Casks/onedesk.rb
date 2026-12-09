@@ -5,10 +5,10 @@ cask "onedesk" do
   # Both come from the same GitHub release; sha256 lines are rewritten by CI
   # (release.yml "Update the Homebrew tap" step) on every version bump.
   if Hardware::CPU.arm?
-    sha256 "caa49b27309cceee2b621f6e406839df885788b424d7baf110cee4c2e11394b6"
+    sha256 "f119f66e17a9acae2cd1f15be4dfa3fc7bd3fce50fee937da7a68cdcdaf999d8"
     url "https://github.com/futuremeng/OneDesk/releases/download/v#{version}/OneDesk-#{version}-arm64.dmg"
   else
-    sha256 "50a419572b5a6a9701cf14a1384ed27607f13586c4137a01706bcc9a1900673b"
+    sha256 "f7ade45f5cbb26555d53af79106bd8ed93d177ab0a0b474800b2ad3f7b87fbef"
     url "https://github.com/futuremeng/OneDesk/releases/download/v#{version}/OneDesk-#{version}.dmg"
   end
 
