@@ -1,5 +1,5 @@
 cask "onedesk" do
-  version "0.14.2"
+  version "0.14.3"
 
   # Dual-arch releases: Apple Silicon gets the arm64 dmg, Intel the plain one.
   # Both come from the same GitHub release; sha256 lines are rewritten by CI
