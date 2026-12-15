@@ -1,14 +1,14 @@
 cask "onedesk" do
-  version "0.14.627"
+  version "0.14.628"
 
   # Dual-arch releases: Apple Silicon gets the arm64 dmg, Intel the plain one.
   # Both come from the same GitHub release; sha256 lines are rewritten by CI
   # (release.yml "Update the Homebrew tap" step) on every version bump.
   if Hardware::CPU.arm?
-    sha256 "e9dda853d1410f07854b1f468ae7ad0077a67922227387a44db9220cf5778c16"
+    sha256 "edcaae90d5ee55ff1ea178b6768f96a13380a56de46d1eac7a6329efbbe7fde8"
     url "https://github.com/futuremeng/OneDesk/releases/download/v#{version}/OneDesk-#{version}-arm64.dmg"
   else
-    sha256 "5c7a85935a830635465c7a8c22260eb5ae7716751f2be814fd811b15eada8edc"
+    sha256 "4139d240ad5018db8b1c6682093b7ec8a925a590350c1e38bf9cf06848d3117e"
     url "https://github.com/futuremeng/OneDesk/releases/download/v#{version}/OneDesk-#{version}.dmg"
   end
 
